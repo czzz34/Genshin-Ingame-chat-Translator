@@ -1,0 +1,1 @@
+# Genshin-Ingame-chat-Translator
