@@ -43,25 +43,7 @@ pip install PyQt5 googletrans==4.0.0-rc1 opencv-python numpy pyautogui easyocr t
 
 ---
 
-## 🚀 How to Run
 
-1. Clone this repository:
-```bash
-git clone https://github.com/YourUsername/Genshin-Ingame-chat-Translator.git
-cd Genshin-Ingame-chat-Translator
-
-
-```
-
-
-
-```
-2. Run the main application script (ensure Genshin Impact is running in Windowed or Borderless Windowed mode):
-   ```bash
-   python main.py
-   
-
-```
 
 ---
 
